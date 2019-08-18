@@ -111,7 +111,7 @@
 		- [ ] Fields that clash cause user prompt or trigger other fixer functions
 
 
-# BibTex simplifier
+# BibTex Simplifier
 
 - [ ] Simplify **conference names**
 	- [ ] Use _dictionary of conference names_
@@ -130,7 +130,7 @@
 # Auxiliary
 
 
-## **Dictionary of conference names**
+## Dictionary of conference names
 
 - [ ] Allow full name, name variation, short name
 - [ ] Names should allow for number placeholder
@@ -138,7 +138,7 @@
 - [ ] **Additional script** to suggest possible name variations
 
 
-## **Key formatting**
+## Key formatting
 
 - [ ] There might already be an open source system for standardising BibTex keys. This is also used by Zotero. Gotta check that out.
 
@@ -193,7 +193,7 @@
 - [ ] If proceedings title contains an index (e.g. "Proceedings of the 5th Conference on Examples") we can infer year and all other pieces of information from it.
 
 
-# BibTexNanny Input Parameters
+# Input Parameters
 
 
 ## Input methods
