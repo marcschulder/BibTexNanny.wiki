@@ -1,3 +1,26 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [BibTex file consistency checker](#bibtex-file-consistency-checker)
+- [BibTex Fixer](#bibtex-fixer)
+- [BibTex Simplifier](#bibtex-simplifier)
+- [Auxiliary](#auxiliary)
+	- [Dictionary of conference names](#dictionary-of-conference-names)
+	- [Key formatting](#key-formatting)
+		- [Relevant factors for key formatting](#relevant-factors-for-key-formatting)
+		- [Common formats](#common-formats)
+		- [How to choose format](#how-to-choose-format)
+- [Field Inference](#field-inference)
+- [Input Parameters](#input-parameters)
+	- [Input methods](#input-methods)
+	- [Internal processing](#internal-processing)
+	- [Required states for custom variables](#required-states-for-custom-variables)
+		- [Consistency checker](#consistency-checker)
+		- [Fixer](#fixer)
+		- [Consistency + Fixer](#consistency-fixer)
+		- [Simplifier](#simplifier)
+
+<!-- /TOC -->
+
 # BibTex file consistency checker
 
 - [ ] Find **duplicates**
