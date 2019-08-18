@@ -18,7 +18,7 @@ BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and gene
 			- [x] Pairs of entries for presentation and paper (what is the entry type for the presentation).
 				- _Allow users to define entry types that should be ignored when looking for duplicate titles. This way you can for example model presentations as _`@misc`_ entries and have them be ignored_
 			- [ ] Pre-print and published version of paper.
-			- [ ] Author who actually named different papers differently (in what cases would this happen?)
+			- [ ] Author who actually named different papers the same
 			- [ ] Different editions of a book.
 			- [ ] Possibly paper and extended version of it as journal article.
 - [x] Warnings for **missing fields**
@@ -41,7 +41,7 @@ BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and gene
 		- [x] All-caps names
 		- [ ] Bad use of latex commands
 		- [x] Missing spaces between initials
-		- [ ] Other bad formattings
+		- [ ] Other bad formatting
 	- [ ] Warning for all-caps texts
 	- [ ] Notice bad months
 	- [ ] Check if desired key format is followed (see _entry key format_)
@@ -49,7 +49,7 @@ BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and gene
 	- [ ] Different names for **conferences** (see _dictionary of conference names_)
 	- [ ] **Name** formatting
 		- [x] Names or parts of names written in all caps (`MICKEY MOUSE` or `Mickey MOUSE`)
-			- [ ] Identify when an all-caps name part is actually intials written without period or whitespace
+			- [ ] Identify when an all-caps name part is actually initials written without period or whitespace
 		- [x] Name initials
 			- [x] Initial written without period (`Mickey D Mouse`)
 			- [x] Multiple initials written without whitespace (`Mickey A.B. Mouse`)
@@ -68,12 +68,12 @@ BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and gene
 
 - [ ] **Infer fields from other entries**
 	- [x] _**Basic inference functionality**_
-	- [ ] Add more inferrable fields (see _Field Inference_)
+	- [ ] Add more inferable fields (see _Field Inference_)
 	- [ ] Add functionality for mapping information across types (e.g. from _proceeding_ to _inproceedings_)
 - [ ] **Infer full names**
 	- [x] Infer full name form of initials when the full name is used elsewhere
 	- [ ] Infer proper non-ASCII spelling of a name when is it used elsewhere
-- [ ] **Fix inconstistent fields**
+- [ ] **Fix inconsistent fields**
 	- [ ] Replace **conference** name variations with main name (see _dictionary of conference names_)
 	- [ ] Expand **name initials** to full names
 		- [x] Infer full name form of initials when the full name is used elsewhere
@@ -149,7 +149,7 @@ BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and gene
 
 ## **Key formatting**
 
-- [ ] There might already be an open source system for standardising BibTex keys. This is also used by Zotero. Gotra check that out.
+- [ ] There might already be an open source system for standardising BibTex keys. This is also used by Zotero. Gotta check that out.
 
 
 ### Relevant factors for key formatting
@@ -217,7 +217,7 @@ BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and gene
 2. Custom object with lots of boolean fields
 	- More design effort, but probably more flexible
 	- Should have different class for each Nanny component
-		- As the tasks overlap considerably, there should be a NannyConfig superclass and inherriting classes for the components.
+		- As the tasks overlap considerably, there should be a NannyConfig superclass and inheriting classes for the components.
 		- Accessing config info should be done via functions, not fields, to allow custom processing of the stored information
 
 
