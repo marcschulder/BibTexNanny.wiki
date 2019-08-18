@@ -7,17 +7,6 @@ BibTexNanny is a tool to check the consistency of BibTex files, fix common mista
 
 BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and generate BibTex files.
 
-The following fixes and changes should be made to _biblib_:
-
-- [x] Add BibDesk-compatibility mode for BibTex output
-- [ ] Fix issues with loading bad month information
-	- _Can't replicate issue anymore, not sure what changed._
-- [x] Add ability to handle duplicate keys
-- [ ] Prevent BibTex Parser from dropping metadata and comment lines
-	- [x] BibTexNanny internal work-around
-- [ ] When names are parsed, curly braces need to be handled correctly
-
-
 # BibTex file consistency checker
 
 - [ ] Find **duplicates**
