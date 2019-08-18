@@ -189,7 +189,7 @@
 - [ ] **inbook**: title + year => address, month, editor, publisher
 - [x] **incollection**: booktitle + year => address, month, editor, publisher
 - [x] i**nproceedings**: booktitle + year => address, month, editor, organization, publisher
-- [ ] **proceedings**: booktitle + year => i**nproceedings: **address, month, editor, organization, publisher
+- [ ] **proceedings**: booktitle + year => **inproceedings:** address, month, editor, organization, publisher
 - [ ] If proceedings title contains an index (e.g. "Proceedings of the 5th Conference on Examples") we can infer year and all other pieces of information from it.
 
 
