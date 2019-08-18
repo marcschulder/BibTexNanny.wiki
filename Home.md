@@ -6,9 +6,9 @@ BibTexNanny is a tool to check the consistency of BibTex files, fix common mista
 ## Dependencies
 BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and generate BibTex files.
 
-## [Features](../Features/)
+## [Features](Features/)
 
-## [Notes](../Notes/)
+## [Notes](Notes/)
 
 ## Related tools
 - [helm-bibtex](https://github.com/tmalsburg/helm-bibtex)
