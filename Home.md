@@ -3,7 +3,7 @@
 BibTexNanny is a tool to check the consistency of BibTex files, fix common mistakes and generate simplified versions of a bibliography.
 
 
-# BibTex Parser
+## Dependencies
 
 BibTexNanny uses [biblib](https://github.com/aclements/biblib) to parse and generate BibTex files.
 
@@ -257,8 +257,8 @@ Should have separate config files.
 - [ ] Variables for conversion functions
 
 
-# People working on related tools
+# Related tools
 
-- [Titus von der Malsburg](https://github.com/tmalsburg/helm-bibtex)
-- [Marten van Schijndel](https://github.com/vansky/bibfile_cleaner)
-	- [Dave's fork](https://github.com/dmhowcroft/bibfile_cleaner)
+- [helm-bibtex](https://github.com/tmalsburg/helm-bibtex)
+- [bibfile_cleaner](https://github.com/vansky/bibfile_cleaner)
+	- [Dave Howcroft's fork](https://github.com/dmhowcroft/bibfile_cleaner)
